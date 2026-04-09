@@ -1,7 +1,7 @@
 ## Interface: 120000
 ## Title: DismissOptionSeparation
 ## Notes: Adds visual separation before dismiss-style gossip options.
-## Author: Peter Philip Smith
+## Author: Hentaya
 ## Version: 1.0.0
 ## X-Credits: Inspired by Dismiss Chat Option Spacer by plusmouse
 
